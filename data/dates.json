@@ -1,0 +1,6 @@
+{
+  "default": "2026-12-06",
+  "available": [
+    {"date": "2026-12-06", "news": "news/2026-12-06.json", "translations": "translations/2026-12-06.json"}
+  ]
+}

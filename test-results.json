@@ -1,0 +1,59 @@
+{
+  "result": "pass",
+  "testedAt": "2026-12-06T18:56:02.284709Z",
+  "environment": {
+    "pythonActuallyRun": "3.13.17 (official embeddable package)",
+    "pythonTarget": "3.13",
+    "browser": "Google Chrome headless"
+  },
+  "data": {
+    "date": "2026-12-06",
+    "regions": 7,
+    "stories": 9,
+    "languages": 6
+  },
+  "image": {
+    "runs": 2,
+    "byteIdentical": true,
+    "width": 960,
+    "height": 960,
+    "bytes": 13394,
+    "sha256": "23ae0d168ff1bd04521a2155d5f516871fa85cc2b954e565cdd9663f9c770a20"
+  },
+  "browser": {
+    "result": "pass",
+    "mode": "file:// direct open",
+    "initial": {
+      "titleOk": true,
+      "regions": 7,
+      "stories": 9,
+      "canvas": true,
+      "data": true,
+      "errors": []
+    },
+    "keyboardRotated": true,
+    "pointerDragRotated": true,
+    "language": {
+      "lang": "en",
+      "label": "Language"
+    },
+    "pagination": {
+      "counter": "2/2",
+      "transform": "translateX(-100%)"
+    },
+    "mobile": {
+      "width": 390,
+      "globeBeforeCard": true,
+      "connections": "none",
+      "overflow": true
+    },
+    "screenshot": "output/browser-mobile.png"
+  },
+  "commands": [
+    "python tools/build_bundle.py",
+    "node --check assets/app.js",
+    "python main.py (twice)",
+    "python tests/validate_project.py",
+    "powershell -NoProfile -ExecutionPolicy Bypass -File tests/browser_smoke.ps1"
+  ]
+}

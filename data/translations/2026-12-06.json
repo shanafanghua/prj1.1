@@ -1,0 +1,94 @@
+{
+  "languages":["zh-CN","ja","en","es","fr","pt"],
+  "ui":{
+    "zh-CN":{"title":"Day News","headline":"今日世界。","tagline":"转动地球仪，查看各地的新闻。","globalBrief":"全球简报","storiesCount":"条新闻","regionsCount":"个地区","dateLabel":"日期","languageLabel":"语言","legend":"热度","low":"低","high":"高","source":"来源","open":"阅读原文","confirmed":"已确认","attributed":"当事方说法","preliminary":"初步结果","scheduled":"赛程 / 预告","instructions":"拖动旋转"},
+    "ja":{"title":"Day News","headline":"今日の世界。","tagline":"地球儀を回して、各地のニュースを見る。","globalBrief":"世界速報","storiesCount":"件","regionsCount":"地域","dateLabel":"日付","languageLabel":"言語","legend":"注目度","low":"低","high":"高","source":"情報源","open":"原文を読む","confirmed":"確認済み","attributed":"関係者の主張","preliminary":"暫定結果","scheduled":"予定","instructions":"ドラッグで回転"},
+    "en":{"title":"Day News","headline":"The world today.","tagline":"Turn the globe to see the news from every region.","globalBrief":"Global briefing","storiesCount":"stories","regionsCount":"regions","dateLabel":"Date","languageLabel":"Language","legend":"News heat","low":"Low","high":"High","source":"Source","open":"Read original","confirmed":"Confirmed","attributed":"Attributed claim","preliminary":"Preliminary","scheduled":"Scheduled","instructions":"Drag to rotate"},
+    "es":{"title":"Day News","headline":"El mundo hoy.","tagline":"Gira el globo para ver las noticias de cada región.","globalBrief":"Resumen global","storiesCount":"noticias","regionsCount":"regiones","dateLabel":"Fecha","languageLabel":"Idioma","legend":"Relevancia","low":"Baja","high":"Alta","source":"Fuente","open":"Leer original","confirmed":"Confirmado","attributed":"Declaración atribuida","preliminary":"Preliminar","scheduled":"Programado","instructions":"Arrastra para girar"},
+    "fr":{"title":"Day News","headline":"Le monde aujourd’hui.","tagline":"Faites tourner le globe pour voir les nouvelles de chaque région.","globalBrief":"Briefing mondial","storiesCount":"actualités","regionsCount":"régions","dateLabel":"Date","languageLabel":"Langue","legend":"Intensité","low":"Faible","high":"Forte","source":"Source","open":"Lire l’original","confirmed":"Confirmé","attributed":"Déclaration attribuée","preliminary":"Préliminaire","scheduled":"Prévu","instructions":"Glissez pour tourner"},
+    "pt":{"title":"Day News","headline":"O mundo hoje.","tagline":"Gire o globo para ver as notícias de cada região.","globalBrief":"Resumo global","storiesCount":"notícias","regionsCount":"regiões","dateLabel":"Data","languageLabel":"Idioma","legend":"Relevância","low":"Baixa","high":"Alta","source":"Fonte","open":"Ler original","confirmed":"Confirmado","attributed":"Alegação atribuída","preliminary":"Preliminar","scheduled":"Programado","instructions":"Arraste para girar"}
+  },
+  "regions":{
+    "north-america":{"zh-CN":"北美","ja":"北米","en":"North America","es":"Norteamérica","fr":"Amérique du Nord","pt":"América do Norte"},
+    "south-america":{"zh-CN":"南美","ja":"南米","en":"South America","es":"Sudamérica","fr":"Amérique du Sud","pt":"América do Sul"},
+    "europe":{"zh-CN":"欧洲","ja":"ヨーロッパ","en":"Europe","es":"Europa","fr":"Europe","pt":"Europa"},
+    "africa":{"zh-CN":"非洲","ja":"アフリカ","en":"Africa","es":"África","fr":"Afrique","pt":"África"},
+    "middle-east":{"zh-CN":"中东","ja":"中東","en":"Middle East","es":"Oriente Medio","fr":"Moyen-Orient","pt":"Oriente Médio"},
+    "asia":{"zh-CN":"亚洲","ja":"アジア","en":"Asia","es":"Asia","fr":"Asie","pt":"Ásia"},
+    "oceania":{"zh-CN":"大洋洲","ja":"オセアニア","en":"Oceania","es":"Oceanía","fr":"Océanie","pt":"Oceania"}
+  },
+  "items":{
+    "schumer-retirement":{
+      "zh-CN":{"title":"舒默称将于 2028 年离开参议院","summary":"美国参议院民主党领袖查克·舒默表示不再竞选连任，其纽约州席位和党团领导权都将出现竞争。"},
+      "ja":{"title":"シューマー氏、2028年に上院を去る意向","summary":"米上院民主党トップのチャック・シューマー氏は再選を目指さないと表明し、議席と党指導部の後継争いが始まる。"},
+      "en":{"title":"Schumer says he will leave the Senate in 2028","summary":"U.S. Senate Democratic leader Chuck Schumer said he will not seek another term, opening contests for his New York seat and party leadership."},
+      "es":{"title":"Schumer dice que dejará el Senado en 2028","summary":"El líder demócrata del Senado de EE. UU. no buscará otro mandato, abriendo la disputa por su escaño y el liderazgo del partido."},
+      "fr":{"title":"Schumer annonce son départ du Sénat en 2028","summary":"Le chef démocrate du Sénat américain ne sollicitera pas un nouveau mandat, ouvrant la course à son siège et à la direction du parti."},
+      "pt":{"title":"Schumer diz que deixará o Senado em 2028","summary":"O líder democrata do Senado dos EUA não buscará outro mandato, abrindo disputas por sua cadeira e pela liderança do partido."}
+    },
+    "machado-oil":{
+      "zh-CN":{"title":"Axios：美方官员就委内瑞拉石油协议警告马查多","summary":"Axios 援引匿名美国官员称，他们警告玛丽亚·科里纳·马查多不要破坏美国支持的石油合同；这并非公开指令。"},
+      "ja":{"title":"米当局者、ベネズエラ石油契約を巡りマチャド氏に警告とAxios","summary":"Axiosは匿名の米当局者を引用。公表された指令ではなく、情報源に基づく報道である。"},
+      "en":{"title":"U.S. officials warn Machado over Venezuela oil deals, Axios reports","summary":"Axios cited unnamed U.S. officials saying they warned María Corina Machado not to disrupt U.S.-backed oil contracts. The warning is an attributed report, not a public directive."},
+      "es":{"title":"Funcionarios de EE. UU. advierten a Machado sobre acuerdos petroleros, según Axios","summary":"Axios citó a funcionarios anónimos; la advertencia es un reporte atribuido, no una orden pública."},
+      "fr":{"title":"Des responsables américains mettent Machado en garde sur le pétrole, selon Axios","summary":"Axios cite des responsables anonymes : il s’agit d’une information attribuée, pas d’une directive publique."},
+      "pt":{"title":"Autoridades dos EUA alertam Machado sobre acordos de petróleo, diz Axios","summary":"A Axios citou autoridades anônimas; trata-se de relato atribuído, não de uma ordem pública."}
+    },
+    "mi6-ai":{
+      "zh-CN":{"title":"军情六处负责人警告 AI 或加剧冲突与网络破坏","summary":"布莱斯·梅特雷韦利在公开演讲中警告 AI 武器、基础设施攻击及俄罗斯信息战；这些属于该机构负责人的判断。"},
+      "ja":{"title":"MI6長官、AIが紛争とサイバー攻撃を加速させると警告","summary":"公開演説でAI兵器やインフラ攻撃に言及。内容は長官による評価である。"},
+      "en":{"title":"MI6 chief warns AI could accelerate conflict and cyber disruption","summary":"In a public speech, MI6 chief Blaise Metreweli warned of AI-enabled weapons, attacks on infrastructure and Russian information operations. These are the agency chief’s assessments."},
+      "es":{"title":"La jefa del MI6 advierte que la IA puede acelerar conflictos y ataques cibernéticos","summary":"En un discurso público alertó sobre armas con IA y ataques a infraestructuras; son evaluaciones de la jefa de la agencia."},
+      "fr":{"title":"La cheffe du MI6 alerte sur l’accélération des conflits par l’IA","summary":"Dans un discours public, elle a évoqué armes, infrastructures et opérations d’influence ; ce sont ses évaluations."},
+      "pt":{"title":"Chefe do MI6 alerta que IA pode acelerar conflitos e ataques cibernéticos","summary":"Em discurso público, ela citou armas e ataques a infraestrutura; são avaliações da chefe da agência."}
+    },
+    "gambia-count":{
+      "zh-CN":{"title":"冈比亚总统选举初步计票显示巴罗领先","summary":"已公布的 53 个选区中有 21 个完成计票，现任总统阿达马·巴罗领先；尚未宣布胜者。"},
+      "ja":{"title":"ガンビア大統領選、暫定集計でバロウ氏が先行","summary":"53選挙区中21区の集計で現職がリード。勝者はまだ確定していない。"},
+      "en":{"title":"Barrow leads early count in Gambia presidential election","summary":"Published tallies showed incumbent Adama Barrow ahead after 21 of 53 constituencies. No winner had been declared, so the figures remain preliminary."},
+      "es":{"title":"Barrow lidera el recuento inicial en Gambia","summary":"Los datos de 21 de 53 circunscripciones daban ventaja al presidente; aún no había ganador declarado."},
+      "fr":{"title":"Barrow en tête du décompte initial en Gambie","summary":"Les résultats de 21 circonscriptions sur 53 plaçaient le président en tête ; aucun vainqueur n’était proclamé."},
+      "pt":{"title":"Barrow lidera contagem inicial na Gâmbia","summary":"Resultados de 21 de 53 distritos davam vantagem ao presidente; nenhum vencedor havia sido declarado."}
+    },
+    "fujairah-tanker":{
+      "zh-CN":{"title":"油轮在富查伊拉以东遭不明弹体击中","summary":"UKMTO 称一艘锚泊油轮被击中，火势已扑灭。袭击者身份不明，伊朗关于其他船只的说法尚未核实。"},
+      "ja":{"title":"フジャイラ沖でタンカーに不明の飛翔体","summary":"UKMTOは停泊中の船が被弾し火は消し止められたと発表。攻撃主体は不明。"},
+      "en":{"title":"Tanker struck by unknown projectile east of Fujairah","summary":"UKMTO said a tanker was hit while anchored and its fire was extinguished. The attacker was not identified; separate Iranian claims about other ships were unverified."},
+      "es":{"title":"Un proyectil desconocido alcanza un petrolero al este de Fuyaira","summary":"UKMTO informó que el incendio fue extinguido. No se identificó al atacante y otras afirmaciones no estaban verificadas."},
+      "fr":{"title":"Un projectile inconnu frappe un pétrolier à l’est de Fujaïrah","summary":"L’UKMTO a annoncé que l’incendie était éteint. L’auteur n’a pas été identifié."},
+      "pt":{"title":"Projétil desconhecido atinge petroleiro a leste de Fujairah","summary":"A UKMTO informou que o incêndio foi extinto. O autor não foi identificado."}
+    },
+    "iran-motorcycle-licences":{
+      "zh-CN":{"title":"伊朗启动向女性发放摩托车驾照的流程","summary":"警方称 12 月 22 日开始发放。这是未来安排，并不表示驾照已经发出。"},
+      "ja":{"title":"イラン、女性への二輪免許発行手続きを開始","summary":"警察は12月22日から発行予定と説明。現時点で発行済みという意味ではない。"},
+      "en":{"title":"Iran begins process to license women motorcycle riders","summary":"Police said licences would start being issued on 22 December. The announced timetable is a future schedule, not evidence that licences have already been issued."},
+      "es":{"title":"Irán inicia el proceso de licencias de moto para mujeres","summary":"La policía dijo que se emitirían desde el 22 de diciembre; es un calendario futuro."},
+      "fr":{"title":"L’Iran lance la procédure de permis moto pour les femmes","summary":"La police annonce un début des délivrances le 22 décembre ; il s’agit d’un calendrier futur."},
+      "pt":{"title":"Irã inicia processo de habilitação de motociclistas mulheres","summary":"A polícia disse que as licenças começariam em 22 de dezembro; é um cronograma futuro."}
+    },
+    "fujian-tunnel-fire":{
+      "zh-CN":{"title":"福建高速隧道火灾死亡人数升至 26 人","summary":"当地政府称，福建福鼎纪坑隧道内一辆卡车起火造成 26 人死亡，司机已被控制，调查仍在进行。"},
+      "ja":{"title":"福建省の高速道路トンネル火災、死者26人に","summary":"地元当局によるとトラック火災で26人が死亡。運転手は拘束され調査が続く。"},
+      "en":{"title":"Fujian expressway tunnel fire death toll reaches 26","summary":"Local authorities said 26 people died after a truck fire inside the Jikeng tunnel in eastern China. The driver was taken into custody; an investigation was continuing."},
+      "es":{"title":"El incendio de un túnel en Fujian deja 26 muertos","summary":"Autoridades locales dijeron que murieron 26 personas; el conductor fue detenido y la investigación continúa."},
+      "fr":{"title":"L’incendie d’un tunnel au Fujian fait 26 morts","summary":"Les autorités locales font état de 26 morts ; le conducteur a été placé en garde à vue et l’enquête continue."},
+      "pt":{"title":"Incêndio em túnel de Fujian deixa 26 mortos","summary":"Autoridades locais informaram 26 mortes; o motorista foi detido e a investigação prossegue."}
+    },
+    "kim-china-visit":{
+      "zh-CN":{"title":"朝鲜官媒称金正恩访华具有历史意义","summary":"朝鲜官媒称此访“具有历史意义”，中方称其“圆满成功”；这些评价来自两国政府。"},
+      "ja":{"title":"北朝鮮国営メディア、金正恩氏の訪中を評価","summary":"北朝鮮は歴史的、中国は成功と表現。いずれも両政府による評価である。"},
+      "en":{"title":"North Korean state media praises Kim Jong Un’s China visit","summary":"North Korean state media called the visit historic, while China described it as a complete success. The characterization is attributed to the two governments."},
+      "es":{"title":"Medios norcoreanos elogian la visita de Kim a China","summary":"Corea del Norte la llamó histórica y China un éxito; son valoraciones de ambos gobiernos."},
+      "fr":{"title":"Les médias nord-coréens saluent la visite de Kim en Chine","summary":"Pyongyang la dit historique et Pékin réussie ; ces appréciations viennent des deux gouvernements."},
+      "pt":{"title":"Mídia norte-coreana elogia visita de Kim à China","summary":"Pyongyang chamou a visita de histórica e Pequim de sucesso; são avaliações dos dois governos."}
+    },
+    "australia-meta":{
+      "zh-CN":{"title":"Meta 称已移除 150 万个澳大利亚青少年账户","summary":"Meta 报告称依据澳大利亚 16 岁以下限制封禁了 153.6 万个账户；该数字是公司合规声明，并非独立审计。"},
+      "ja":{"title":"Meta、豪州の未成年アカウント150万件を削除と発表","summary":"16歳未満規制に基づく同社の報告値で、独立監査の結果ではない。"},
+      "en":{"title":"Meta says it removed 1.5 million Australian teen accounts","summary":"Meta reported blocking 1.536 million Facebook and Instagram accounts under Australia’s under-16 rule. The number is the company’s compliance claim, not an independent audit."},
+      "es":{"title":"Meta dice haber eliminado 1,5 millones de cuentas juveniles en Australia","summary":"La cifra es una declaración de cumplimiento de la empresa, no una auditoría independiente."},
+      "fr":{"title":"Meta dit avoir supprimé 1,5 million de comptes d’adolescents en Australie","summary":"Ce chiffre relève de la déclaration de conformité de l’entreprise, pas d’un audit indépendant."},
+      "pt":{"title":"Meta diz ter removido 1,5 milhão de contas de adolescentes na Austrália","summary":"O número é uma alegação de conformidade da empresa, não uma auditoria independente."}
+    }
+  }
+}

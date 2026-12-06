@@ -1,0 +1,8 @@
+{
+  "name": "Natural Earth",
+  "dataset": "Admin 0 – Countries, 1:110m",
+  "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+  "repository": "https://github.com/nvkelso/natural-earth-vector",
+  "license": "Public domain",
+  "usage": "Country boundary coordinates are projected at runtime onto the interactive globe."
+}
